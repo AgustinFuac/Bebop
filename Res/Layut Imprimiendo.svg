@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 240 240" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <circle cx="120" cy="120" r="120" style="fill:url(#_Radial1);"/>
+    <g transform="matrix(1,0,0,1,68.285367,-3.909574)">
+        <text x="61.346px" y="92.797px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:18.75px;fill:white;">B: 55</text>
+    </g>
+    <path d="M7.991,120C7.991,58.206 58.18,8.037 120,8.037C181.82,8.037 232.009,58.206 232.009,120C232.009,126.085 227.069,131.026 220.984,131.026C214.898,131.026 209.958,126.085 209.958,120C209.958,70.328 169.649,30.001 120,30.001C70.351,30.001 30.042,70.328 30.042,120C30.042,126.085 25.102,131.026 19.016,131.026C12.931,131.026 7.991,126.085 7.991,120Z" style="fill:url(#_Radial2);"/>
+    <path d="M120,0C186.23,0 240,53.77 240,120C240,186.23 186.23,240 120,240C53.77,240 0,186.23 0,120C0,53.77 53.77,0 120,0ZM7.991,120C7.991,126.085 12.931,131.026 19.016,131.026C25.102,131.026 30.042,126.085 30.042,120C30.042,70.328 70.351,30.001 120,30.001C169.649,30.001 209.958,70.328 209.958,120C209.958,126.085 214.898,131.026 220.984,131.026C227.069,131.026 232.009,126.085 232.009,120C232.009,58.206 181.82,8.037 120,8.037C58.18,8.037 7.991,58.206 7.991,120Z" style="fill:url(#_Radial3);"/>
+    <path d="M7.991,120C7.991,58.206 58.18,8.037 120,8.037C181.82,8.037 232.009,58.206 232.009,120C232.009,126.085 227.069,131.026 220.984,131.026C214.898,131.026 209.958,126.085 209.958,120C209.958,70.328 169.649,30.001 120,30.001C70.351,30.001 30.042,70.328 30.042,120C30.042,126.085 25.102,131.026 19.016,131.026C12.931,131.026 7.991,126.085 7.991,120Z" style="fill:none;stroke:white;stroke-width:2.5px;"/>
+    <g transform="matrix(0.508746,0,0,0.508746,15.135676,138.364685)">
+        <text x="57.886px" y="117.023px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:49.14px;fill:rgb(44,255,5);">Imprimiendo</text>
+    </g>
+    <g transform="matrix(0.773149,0,0,0.773149,9.061455,30.886511)">
+        <text x="73.532px" y="139.754px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:70.06px;fill:white;">69%</text>
+    </g>
+    <g transform="matrix(0.336523,0,0,0.336523,46.756906,45.51895)">
+        <text x="80.894px" y="57.961px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:74.289px;fill:rgb(44,255,5);">221 min</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-1.529121,-3.909574)">
+        <text x="56.137px" y="92.797px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:18.75px;fill:white;">N: 220</text>
+    </g>
+    <g transform="matrix(1,0,0,1,35.326195,74.050628)">
+        <text x="32.732px" y="92.797px" style="font-family:'Arial-BoldMT', 'Arial', sans-serif;font-weight:700;font-size:20.833px;fill:white;">Layer: 653</text>
+    </g>
+    <defs>
+        <radialGradient id="_Radial1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-109.522165,-98.802162,98.802162,-109.522165,170.975754,98.802162)"><stop offset="0" style="stop-color:rgb(181,170,165);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(74,74,74);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1.009421,-120,120,-1.009421,142.677404,120)"><stop offset="0" style="stop-color:rgb(28,242,0);stop-opacity:1"/><stop offset="0.52" style="stop-color:rgb(25,219,0);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(17,143,0);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-116.123822,116.123822,0,120,120)"><stop offset="0" style="stop-color:rgb(44,255,5);stop-opacity:1"/><stop offset="0.8" style="stop-color:rgb(45,45,45);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(45,45,45);stop-opacity:1"/></radialGradient>
+    </defs>
+</svg>

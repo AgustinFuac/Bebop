@@ -1,0 +1,14 @@
+# Claves y datos privados: nunca subir
+config.h
+claves.txt
+.dev.vars*
+.env*
+
+# Copias de seguridad (pueden llevar config.h dentro)
+*_antes_*
+*.zip
+
+# Generado
+.wrangler/
+node_modules/
+build/

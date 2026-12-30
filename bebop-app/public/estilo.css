@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; background: #081A1F; color: #E9F6EF; }
+body { background: linear-gradient(#12363D, #081A1F); font: 17px/1.35 -apple-system, Helvetica, Arial, sans-serif; }
+h1 { margin: 0; font-size: 28px; }
+input, button { font: inherit; color: inherit; border: 1px solid #3B626A; border-radius: 22px; background: #0A1D22; min-height: 44px; padding: 0 18px; }
+button { cursor: pointer; background: #B8F23A; color: #14260A; font-weight: 700; }
+input::placeholder { color: #A3C4BE; }
+#entrar { height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; padding: 24px; }
+#entrar input, #entrar button { width: 100%; max-width: 280px; }
+#entrar img { border-radius: 24px; }
+#error { color: #FF8080; min-height: 1.35em; margin: 0; }
+#app { height: 100%; max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px;
+  padding: calc(env(safe-area-inset-top) + 14px) 14px calc(env(safe-area-inset-bottom) + 12px); }
+header { display: flex; justify-content: space-between; align-items: baseline; padding: 0 6px; }
+#conexion { color: #A3C4BE; font-size: 14px; }
+#conexion.si::before { content: "● "; color: #B8F23A; }
+#conexion.no::before { content: "● "; color: #FF8080; }
+.cristal { border-radius: 28px; padding: 18px; background: #0D252B;
+  border: 1px solid #3B626A; }
+.fila { display: flex; justify-content: space-between; gap: 12px; }
+#porcentaje { font-size: 22px; font-weight: 700; }
+.barra { height: 10px; border-radius: 5px; background: #102C33; margin: 10px 0; overflow: hidden; }
+#relleno { height: 100%; width: 0; background: #B8F23A; transition: width .4s; }
+.tenue { color: #A3C4BE; font-size: 14px; }
+#archivo { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#falta { white-space: nowrap; }
+#chat { flex: 1; overflow-y: auto; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+#chat li { max-width: 82%; padding: 10px 15px; border-radius: 20px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#chat .yo { align-self: flex-end; background: #1A424B; }
+#chat .otro, #chat .bebop { align-self: flex-start; background: #102C33; }
+#chat small { display: block; color: #A3C4BE; font-size: 12px; }
+#chat .espera { color: #A3C4BE; }
+#escribir { display: flex; gap: 8px; }
+#escribir input { flex: 1; min-width: 0; }
+#escribir button { width: 44px; padding: 0; }

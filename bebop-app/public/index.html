@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Bebop">
+  <meta name="theme-color" content="#12363D">
+  <title>Bebop</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <form id="entrar" hidden>
+    <img src="icono-180.png" alt="" width="96" height="96">
+    <h1>Bebop</h1>
+    <input id="clave" type="password" placeholder="Tu clave" autocomplete="current-password" required>
+    <button>Entrar</button>
+    <p id="error" role="alert"></p>
+  </form>
+
+  <main id="app" hidden>
+    <header>
+      <h1>Bebop</h1>
+      <span id="conexion">…</span>
+    </header>
+
+    <section class="cristal" id="tarjeta">
+      <div class="fila"><strong id="estado">Sin datos</strong><span id="porcentaje"></span></div>
+      <div class="barra"><div id="relleno"></div></div>
+      <div class="fila tenue"><span id="archivo"></span><span id="falta"></span></div>
+    </section>
+
+    <ol id="chat" aria-live="polite"></ol>
+
+    <form id="escribir">
+      <input id="texto" placeholder="Pregúntale a Bebop" maxlength="300" autocomplete="off" enterkeyhint="send">
+      <button aria-label="Enviar">↑</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

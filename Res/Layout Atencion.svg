@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 240 240" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="Layout-Atencion" affinity:id="Layout Atencion">
+        <g transform="matrix(1.159172,0,0,1.159172,-21.676497,-20.161044)">
+            <path d="M127.448,37.787L198.932,157.12C200.06,159.002 200.088,161.346 199.006,163.254C197.925,165.163 195.9,166.343 193.706,166.343L50.738,166.343C48.544,166.343 46.52,165.163 45.438,163.254C44.356,161.346 44.384,159.002 45.512,157.12L116.996,37.787C118.096,35.95 120.081,34.826 122.222,34.826C124.364,34.826 126.348,35.95 127.448,37.787Z" style="fill:url(#_Linear1);stroke:rgb(140,134,0);stroke-width:6.11px;"/>
+        </g>
+        <g transform="matrix(0.69861,0,0,0.69861,36.289886,22.068317)">
+            <path d="M120,140.181L102.804,74.609L120,58.458L138.013,74.609L120,140.181Z" style="fill:rgb(162,118,11);"/>
+        </g>
+    </g>
+    <circle cx="120" cy="138.889" r="11.023" style="fill:rgb(162,118,11);"/>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(42.735689,-59.911766,59.911766,42.735689,92.33984,151.142761)"><stop offset="0" style="stop-color:rgb(225,159,0);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(217,255,5);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
