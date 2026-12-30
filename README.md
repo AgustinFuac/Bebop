@@ -73,3 +73,9 @@ Está en `bebop-app/` y usa una cuenta gratuita de Cloudflare. Los pasos están 
 ## Créditos
 
 Secuencia de arranque de la pantalla: [Adafruit GC9A01A](https://github.com/adafruit/Adafruit_GC9A01A). Letras: Liberation Sans, Georgia y Arial. Proyecto no oficial, sin relación con Bambu Lab.
+
+## Licencia y mejoras
+
+Licencia [MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo, conservando el aviso de autoría. Las tipografías pertenecen a sus autores y no entran en esta licencia.
+
+¿Se te ocurre algo mejor? Abre un *issue* con tu idea o un *pull request* con el cambio. No incluyas tu `config.h`.
