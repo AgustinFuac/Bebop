@@ -12,3 +12,7 @@ claves.txt
 .wrangler/
 node_modules/
 build/
+
+# Fotos y vídeos originales; se suben solo las copias reducidas de Docs/readme
+Docs/*
+!Docs/readme/

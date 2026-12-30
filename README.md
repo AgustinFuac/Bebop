@@ -4,7 +4,7 @@ Un pequeño droide de escritorio que vigila una impresora Bambu Lab X1C, muestra
 
 *Desk droid for a Bambu Lab X1C (ESP32-C3 + GC9A01). Code comments are in English, docs in Spanish.*
 
-![Simulación del reloj con subtítulos](bambu_display_v2/subtitulos_simulacion.png)
+<img src="Docs/readme/07-chat.gif" width="320" alt="Bebop, una bola naranja con pantalla redonda, muestra la hora con partículas de colores y contesta con un subtítulo">
 
 ## Qué hace
 
@@ -15,6 +15,18 @@ Un pequeño droide de escritorio que vigila una impresora Bambu Lab X1C, muestra
 - Se le habla desde `http://droide.local` y, si quieres, desde una app web fuera de casa.
 
 Es un proyecto personal, probado solo con una X1C. Lo que falta por probar está en el [informe](Informe%202-0.md).
+
+## Cómo se hizo
+
+| 1. En la protoboard | 2. Soldado, con supervisión | 3. Primer cuerpo impreso |
+|---|---|---|
+| <img src="Docs/readme/01-protoboard.jpg" width="230" alt="Pantalla redonda conectada con cables a una protoboard"> | <img src="Docs/readme/02-soldado.jpg" width="230" alt="Pantalla sobre una placa perforada mostrando una impresión, con el hocico de un gato encima"> | <img src="Docs/readme/03-cuerpo.jpg" width="230" alt="Pantalla dentro de media carcasa naranja, junto a un pulsador y dos tornillos"> |
+
+| 4. En el escritorio | 5. Frases con polvo | 6. Con sensor táctil |
+|---|---|---|
+| <img src="Docs/readme/04-visita.jpg" width="230" alt="Un gato blanco en primer plano y Bebop detrás"> | <img src="Docs/readme/05-frases.gif" width="230" alt="Las partículas borran la hora y escriben una frase"> | <img src="Docs/readme/06-tactil.jpg" width="230" alt="Bebop abierto, con el sensor táctil rojo y una impresión al 25 %"> |
+
+7. Y conversando, como en la imagen del principio: responde con pitidos y subtítulos.
 
 ## Material y conexiones
 
@@ -69,6 +81,7 @@ Está en `bebop-app/` y usa una cuenta gratuita de Cloudflare. Los pasos están 
 - `bambu_display/`: primera versión, de noviembre de 2026.
 - `test_gc9a01/`, `test_pantalla/`: pruebas de pantalla.
 - `Res/`: diseños.
+- `Docs/readme/`: fotos y animaciones de esta página.
 
 ## Créditos
 
